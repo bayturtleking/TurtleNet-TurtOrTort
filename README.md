@@ -4,6 +4,6 @@ it tells you what type of turtle or tortoise is in the picture
 
 models:
 * turtortort58 has 58 species, but accuracy may be lower
-* turtortort47 has 47 species and has better accuracy for those specific species
+* turtortort47 has 48 species and has better accuracy for those specific species
 
 https://turtortort.turtlenet.club
