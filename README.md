@@ -4,7 +4,7 @@ A group of models that tells you what type of turtle is shown in a picture!
 
 
 ## gen 2 models:
-* Turtortort-g2-58 (tot-g2-58) has 58 species. It has an overall 10% better accuracy score than turtortort58 across all 58 species but is a bit slower.
+* Turtortort-g2-58 (tot-g2-58) has 58 species. It has an overall 10% better accuracy score than Turtortort58 gen 1 across all 58 species but is a bit slower.
 
 ## gen 1 models:
 * Turtortort58 (tot58) has 58 species, but accuracy may be lower on species already in turtortort48. It also has a few more images for existing species than Turtortort48.
