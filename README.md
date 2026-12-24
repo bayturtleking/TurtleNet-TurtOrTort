@@ -8,7 +8,7 @@ gen 1 models:
 * turtortort58 (tot58) has 58 species, but accuracy may be lower on species already in turtortort48. it also has a few more images for existing species than turtortort48.
 * turtortort48 (tot47) has 48 species and has better accuracy for those specific species
 gen 0 models:
-* turtortort3 (tot3) has 3 classes (tortoise, sea turtle, freshwater turtle). it has barely any training data and gets it wrong a lot.
+* turtortort3 (tot3) has 3 classes (tortoise, sea turtle, freshwater turtle). it has barely any training data and gets it wrong a lot. this one was made with google teachable machines
 
 
 https://turtortort.turtlenet.club
